@@ -2,10 +2,25 @@ import Reveal from "./Reveal";
 
 const experiences = [
   {
-    role: "Junior Quantitative Developer - Indian Options & Backtesting Systems",
+    role: "Forward Deployed Engineer Intern",
+    company: "Ushur",
+    location: "Bengaluru, India",
+    period: "Sep 2026 → Present",
+    description: [
+      "Own claims automation for a travel-insurance administrator: migrated 6 claims workflows to Ushur Studio and shipped them to production across IVR, SMS, and web.",
+      "Integrated an OAuth-secured eligibility REST API with token refresh, timeouts, and failure alerts, and built a multi-account lookup that merges results across accounts.",
+      "Build and test agentic AI agents for insurance claims and applications.",
+      "Migrated healthcare workflows, including a patient-reorder flow with identity verification and error handling.",
+      "Diagnose production issues, ship fixes, and write customer-facing solution documents.",
+    ],
+    tags: ["Agentic AI", "Workflow Automation", "REST APIs", "OAuth", "IVR / SMS"],
+    link: "https://www.ushur.com",
+  },
+  {
+    role: "Junior Quantitative Developer Intern - Indian Options & Backtesting Systems",
     company: "RPG Trading DMCC",
     location: "Dubai, UAE",
-    period: "Jun 2026 → Present",
+    period: "Jun 2026 → Aug 2026",
     description: [
       "Built RConnect, an event-driven options backtesting engine (QuantConnect/LEAN-style) for NSE index derivatives: ~48k LOC of Python/FastAPI with margin, Greeks, optimizer, and walk-forward, backed by 796 tests.",
       "Ran adversarial quant audits and fixed 186+ correctness defects: look-ahead bias, intrabar stops, end-of-day mark-to-market loss, and margin double-counting, each locked in with regression tests.",

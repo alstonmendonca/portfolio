@@ -26,7 +26,7 @@ const spaceGrotesk = Space_Grotesk({
 export const metadata: Metadata = {
   title: "Alston Daniel Mendonca | Software Developer & AI/ML Engineer · Bengaluru",
   description:
-    "Portfolio of Alston Daniel Mendonca, a Bengaluru-based Software Developer & AI/ML Engineer with 1.5+ years of professional experience. Specialized in NLP, Computer Vision, LLM integration, and production-ready applications.",
+    "Portfolio of Alston Daniel Mendonca, a Bengaluru-based Software Developer & AI/ML Engineer with 2+ years of professional experience. Specialized in NLP, Computer Vision, LLM integration, and production-ready applications.",
   keywords: [
     "Alston Mendonca",
     "Alston Daniel Mendonca",

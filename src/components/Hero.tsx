@@ -34,7 +34,7 @@ export default function Hero() {
 
       <Reveal as="p" className="hero__meta" index={3}>
         <span>
-          <b>1.5+</b> yrs shipping
+          <b>2+</b> yrs shipping
         </span>
         <span>
           BERT <b>~99%</b>
@@ -43,7 +43,7 @@ export default function Hero() {
           <b>48k</b> LOC engine
         </span>
         <span>
-          CGPA <b>9.58</b>
+          CGPA <b>9.51</b>
         </span>
       </Reveal>
 

@@ -27,7 +27,7 @@ const projects = [
     description:
       "A self-refining generative-AI system where two LLMs iteratively critique and improve each other's outputs, with multi-model orchestration via Amazon Bedrock. Full-stack app built with Next.js and FastAPI with real-time streaming, driving automated quality improvement across reasoning, code generation, and creative writing.",
     tags: ["Next.js", "AWS Bedrock", "Boto3", "FastAPI", "Node.js"],
-    github: "https://github.com/alstonmendonca",
+    github: "https://github.com/alstonmendonca/DueLLM",
     featured: true,
   },
   {
@@ -47,6 +47,15 @@ const projects = [
     tags: ["Electron.js", "React", "Node.js", "SQLite", "Git"],
     github: "https://github.com/alstonmendonca/ProperLCP",
     featured: true,
+  },
+  {
+    title: "openMouse",
+    subtitle: "Multi-pointer input for Windows · alpha",
+    description:
+      "An open-source C++17 tool that gives each connected mouse its own on-screen pointer on a shared Windows desktop, so two people can work on one PC. Runs from the system tray with no driver or admin rights.",
+    tags: ["C++17", "Win32", "Raw Input", "CMake"],
+    github: "https://github.com/alstonmendonca/openMouse",
+    featured: false,
   },
   {
     title: "SHANTHI",

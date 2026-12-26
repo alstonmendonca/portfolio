@@ -4,7 +4,7 @@ const education = [
   {
     school: "St. Joseph Engineering College",
     degree: "B.E. Artificial Intelligence & Machine Learning",
-    grade: "CGPA 9.58 / 10",
+    grade: "CGPA 9.51 / 10",
     period: "2022 → 2026",
     location: "Mangaluru, India",
     coursework:

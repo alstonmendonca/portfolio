@@ -4,8 +4,8 @@ import { useEffect, useRef, useState } from "react";
 
 const stats = [
   { value: 196.9, suffix: "M", label: "LSEG quotes analyzed", decimals: 1 },
-  { value: 1.5, suffix: "+", label: "years in production", decimals: 1 },
-  { value: 9.58, suffix: "", label: "CGPA / 10", decimals: 2 },
+  { value: 2, suffix: "+", label: "years in production", decimals: 0 },
+  { value: 9.51, suffix: "", label: "CGPA / 10", decimals: 2 },
   { value: 7, suffix: "+", label: "projects shipped", decimals: 0 },
 ];
 

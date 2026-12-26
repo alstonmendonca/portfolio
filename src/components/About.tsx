@@ -23,7 +23,7 @@ export default function About() {
         <Reveal className="about-body" index={1}>
           <p>
             I&apos;m a Bengaluru-based Software Developer &amp; AI/ML Engineer with
-            1.5+ years of professional experience building and deploying
+            2+ years of professional experience building and deploying
             machine-learning systems. I specialize in NLP, Computer Vision, and
             LLM integration, from React/Next.js frontends to Node.js and FastAPI
             backends.
